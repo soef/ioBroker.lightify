@@ -91,6 +91,7 @@
         "extIcon": "https://raw.githubusercontent.com/soef/iobroker.lightify/master/admin/lightify.png",
         "readme": "https://github.com/soef/iobroker.lightify/blob/master/README.md",
         "loglevel": "info",
+        "tier": 2,
         "type": "lighting",
         "enabled": true,
         "authors": [
