@@ -76,7 +76,7 @@ Please configure first all devices via Lightify app.
 ## License
 The MIT License (MIT)
 
-Copyright (c) 2016-2017 soef <soef@gmx.net>
+Copyright (c) 2016-2026 soef <soef@gmx.net>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
